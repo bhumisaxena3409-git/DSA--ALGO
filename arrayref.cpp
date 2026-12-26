@@ -7,7 +7,7 @@ using namespace std;
     }
     int main(){
         int arr[5]={12,3,23,43,22};
-        change(arr,5);
+        change(arr,5);          //arr means address of 1st element
         for(int i=0;i<5;i++){
             cout<<arr[i]<<" ";
         }

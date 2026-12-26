@@ -89,3 +89,4 @@ int main(){
     int n=9;
     unique(arr,n);
 }
+
