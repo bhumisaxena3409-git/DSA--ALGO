@@ -3,23 +3,25 @@
 using namespace std;
 int majorityelement(vector <int>& nums){
     int n=nums.size();
-     for(int val:nums){
-        int freq=0;
-        for(int i:nums){
-            if(val==i){
-                freq++;
-            }
-        }
-    if(freq>n/2){
-           return val;
-        }
+    int freq=0,ans=0;
+    for(int i=0;i<n;i++){
+        if(freq==0){
+            ans=nums[i];
     }
-    return -1;
+    if(ans=nums[i]){
+        freq++;
+    }
+    else{
+        freq--;
+    }
 }
+return ans;
+}
+    
 int main(){
     vector <int> nums={1,2,2,1,1,1};
-    int f=majorityelement(nums);
-    cout<<"ans is"<<f;
+    cout<<majorityelement(nums);
+    
     
    
     return 0;
