@@ -29,35 +29,23 @@ int main(){
 //         }
 //         cout<<endl;
 //     }
-     for(int i=0;i<=3;i++){
-        for(int j=0;j<=3-i-1;j++){
+     for(int i=0;i<4;i++){
+        for(int j=0;j<4-1-i;j++){
              cout<<" ";
         }
-        cout<<"*";
-        if(i!=0){
-            for(int j=0;j<=2*i-1;j++){
-             cout<<" ";
-        }
-        cout<<"* ";
+        for(int j=0;j<2*i-1;j++){
+          cout<<"*";
         }
         cout<<endl;
      }
-     
-     
-           
-     for(int i=0;i<=3-1;i++){
-        for(int j=0;j<=i+1;j++){
-             cout<<" ";
-        }
-        cout<<"* ";
-        if(i!=3-2){
-            for(int j=0;j<=2*(3-i)-5;j++){
-             cout<<" ";
-        }
-        cout<<"*";
-        }
-        cout<<endl;
-    }
-     
+     for(int i=2;i>=0;i--){
+          for(int j=0;j<4-1-i;j++){
+               cout<<" ";
+          }
+          for(int j=0;j<2*i-1;j++){
+          cout<<"*";
+          }
+          cout<<endl;
+     }
     return 0;
 }
