@@ -84,7 +84,7 @@ void unique(int arr[],int n){
       }
     }
 }
-int main(){
+int main(){ 
     int arr[]={2,6,2,1,8,9,8,6,11};
     int n=9;
     unique(arr,n);
